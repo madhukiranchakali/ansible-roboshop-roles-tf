@@ -1,0 +1,9 @@
+MONGODB_HOST: mongodb.madhukiran.store
+REDIS_HOST: redis.madhukiran.store
+CATALOGUE_HOST: catalogue.madhukiran.store
+CART_HOST: cart.madhukiran.store
+USER_HOST: user.madhukiran.store
+RABBITMQ_HOST: rabbitmq.madhukiran.store
+MYSQL_HOST: mysql.madhukiran.store
+SHIPPING_HOST: shipping.madhukiran.store
+PAYMENT_HOST: payment.madhukiran.store
